@@ -1,0 +1,41 @@
+@import url("https://fonts.googleapis.com/css2?family=Onest:wght@100..900&family=Figtree:ital,wght@0,300..900;1,300..900&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Onest", sans-serif;
+  --font-figtree: "Figtree", sans-serif;
+}
+
+/* App.css or your main CSS file */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff; /* Dark background for desktop */
+  min-height: 100vh;
+  font-family: "Onest", sans-serif;
+}
+
+.mobile-container {
+  max-width: 500px; /* Adjust to your mobile design width */
+  min-height: 100vh;
+  margin: 0 auto;
+  background-color: #ffffff; /* Your app's background color */
+  position: relative;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Make it responsive - full width on actual mobile devices */
+@media (max-width: 768px) {
+  .mobile-container {
+    max-width: 100%;
+    box-shadow: none;
+  }
+}
